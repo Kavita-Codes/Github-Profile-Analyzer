@@ -1,6 +1,6 @@
 # 🔍 GitHub Profile Analyzer
 
-A clean and interactive web app that lets you **search any GitHub user**, analyze their profile, and view their top repositories — all in a beautiful UI.
+A clean and interactive web app that lets you **search any GitHub user**, analyze their profile, and view their top repositories  all in a beautiful UI.
 > Built using **HTML, CSS, JavaScript + GitHub Public API**
 
 ## 🚀 Features
@@ -125,7 +125,7 @@ This project is open-source and free to use for learning purposes.
 Made with ❤️ while learning full-stack development.
 
 **Your Name**
-GitHub: https://github.com/your-username
+GitHub: https://github.com/Kavita-Codes
 
 ---
 
