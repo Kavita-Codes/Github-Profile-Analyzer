@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>GitHub Profile Analyzer</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <!-- ===== NAVBAR ===== -->
+    <header class="navbar">
+        <h1>GitHub Profile Analyzer</h1>
+    </header>
+
+  <!-- ===== SEARCH SECTION ===== -->
+<section class="search-section">
+    <div class="search-box">
+        <input
+            type="text"
+            id="username"
+            placeholder="Search GitHub username..."
+            autocomplete="off"
+        />
+        <button id="search-btn">Search</button>
+
+        <!-- Suggestions Dropdown -->
+        <div id="suggestions" class="suggestions"></div>
+    </div>
+</section>
+
+    <!-- ===== PROFILE RESULT ===== -->
+    <section id="profile"></section>
+
+    <!-- ===== REPOSITORIES ===== -->
+    <section class="repo-wrapper">
+        <h2>Top Repositories</h2>
+        <div id="repos" class="repo-grid"></div>
+    </section>
+
+    <!-- ===== FOOTER ===== -->
+    <footer class="footer">
+        <p>Built using GitHub Public API</p>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
